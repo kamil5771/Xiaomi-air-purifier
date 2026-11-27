@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.2.6 - 2026-11-27
+- SVG geometry measured in pixels from the original PNG card: body, display circle (lower, centered under labels), ring, Wi-Fi, grille and title.
+- Halftone grille with dots growing towards the bottom, like the original.
+- Canvas 480x327 to match original card height.
+
+
+## v1.2.6 - 2026-11-27
+- SVG geometry measured in pixels from the original PNG card: body, display circle (lower, centered under labels), ring, Wi-Fi, grille and title.
+- Halftone grille with dots growing towards the bottom, like the original.
+- Canvas 480x327 to match original card height.
+
+
 ## v1.2.5 - 2026-11-27
 - Purifier body and grille moved so the display circle is horizontally centered in the body (axis x=329).
 
