@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.5 - 2026-11-27
+- Purifier body and grille moved so the display circle is horizontally centered in the body (axis x=329).
+
+
 ## v1.2.4 - 2026-11-27
 - Display circle centered on the PM2.5 / temperature / humidity labels (cx 329, cy 92).
 - Ring and Wi-Fi icon aligned to the new circle.
