@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330">
+<defs><linearGradient id="body" x1="0" x2="1"><stop stop-color="#f7f8fa"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#cbd0d4"/></linearGradient><pattern id="holes" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="3" r="1.25" fill="#51575d"/><circle cx="7.5" cy="8" r="1.25" fill="#51575d"/></pattern><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20272b"/><stop offset="1" stop-color="#121619"/></linearGradient></defs>
+<rect width="480" height="330" fill="url(#bg)"/>
+<rect x="218" y="15" width="245" height="285" rx="9" fill="url(#body)"/>
+<path d="M218 225H463V291Q463 300 454 300H227Q218 300 218 291Z" fill="url(#holes)"/>
+<circle cx="340" cy="127" r="84" fill="#050608"/>
+<circle cx="340" cy="187" r="12" fill="none" stroke="#3fda43" stroke-width="2" opacity=".8"/>
+<circle cx="340" cy="187" r="7" fill="none" stroke="#6b7780" stroke-width="1"/>
+<text x="240" y="321" font-family="Arial,sans-serif" font-size="19" fill="#edf3f6">Mi Air Purifier 3H</text>
+</svg>
