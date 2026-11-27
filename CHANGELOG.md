@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.3 - 2026-11-27
+- All control positions, sizes and colors restored 1:1 from the original card (power icon 80px).
+- Original card border (turquoise, radius 18px) applied.
+- Grille perforation with density gradient like the original artwork.
+
+
 ## v1.2.2 - 2026-11-27
 - SVG geometry measured from the original PNG card (480x321): display circle, ring, Wi-Fi and title positions.
 - PM2.5, temperature, humidity, filter and motor labels restored to the original positions and sizes.
