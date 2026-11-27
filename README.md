@@ -1,4 +1,4 @@
-# Mi Air Purifier 3H SVG Card (v1.1.1)
+# Mi Air Purifier 3H SVG Card (v1.2.0)
 
 A vector-based Home Assistant dashboard card for Xiaomi Mi Air Purifier 3H, using native `picture-elements` controls and a bundled SVG asset. No PNG images.
 
@@ -19,6 +19,10 @@ The bundled JavaScript and SVG are installed together in `www/community/mi-air-p
 
 - Home Assistant with HACS and the native Picture Elements card.
 - The entities, helpers, and scripts referenced in the original YAML must exist. This project does **not** create them.
+
+## Visual editor
+
+Open the card in the Home Assistant dashboard editor and use the visual editor to select device entities, sensors, helpers and scripts. All fields are optional: leaving defaults preserves the original setup. Script fields use service names such as `script.favorite_up`.
 
 ## Entity mapping
 

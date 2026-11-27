@@ -250,10 +250,10 @@ elements:
     tap_action:
       action: more-info
     style:
-      top: 27%
+      top: 29%
       left: 70.6%
       color: white
-      font-size: 140%
+      font-size: 150%
       font-weight: '600'
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_temperature_p_3_8
@@ -262,9 +262,9 @@ elements:
       action: more-info
     style:
       top: 39%
-      left: 66.5%
+      left: 65.8%
       color: white
-      font-size: 72%
+      font-size: 75%
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7
     title: Wilgotność
@@ -272,9 +272,9 @@ elements:
       action: more-info
     style:
       top: 39%
-      left: 77%
+      left: 75.5%
       color: white
-      font-size: 72%
+      font-size: 75%
 - type: conditional
   conditions:
   - entity: fan.zhimi_de_407512436_mb3_s_2_air_purifier
@@ -286,10 +286,10 @@ elements:
     tap_action:
       action: more-info
     style:
-      top: 27%
+      top: 29%
       left: 70.6%
       color: '#8b949b'
-      font-size: 140%
+      font-size: 150%
       font-weight: '600'
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_temperature_p_3_8
@@ -298,9 +298,9 @@ elements:
       action: more-info
     style:
       top: 39%
-      left: 66.5%
+      left: 65.8%
       color: '#8b949b'
-      font-size: 72%
+      font-size: 75%
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7
     title: Wilgotność
@@ -308,9 +308,9 @@ elements:
       action: more-info
     style:
       top: 39%
-      left: 77%
+      left: 75.5%
       color: '#8b949b'
-      font-size: 72%
+      font-size: 75%
 - type: state-label
   entity: sensor.zhimi_de_407512436_mb3_filter_life_level_p_4_3
   title: Pozostała żywotność filtra

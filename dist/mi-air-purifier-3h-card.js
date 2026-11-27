@@ -1,5 +1,5 @@
-/* Mi Air Purifier 3H SVG Card v1.1.1 */
-const DEFAULT_CONFIG = {"type":"picture-elements","image":"__SVG_ASSET__","elements":[{"type":"state-icon","entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","icon":"mdi:power-standby","title":"Zasilanie","tap_action":{"action":"call-service","service":"fan.toggle","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier"},"confirmation":{"text":"Czy na pewno chcesz zmienić stan oczyszczacza?"}},"hold_action":{"action":"more-info"},"style":{"top":"9%","left":"9%","--mdc-icon-size":"58px","--paper-item-icon-color":"#ff9800","--paper-item-icon-active-color":"#26c6da","filter":"drop-shadow(0 0 5px rgba(38,198,218,.35))"}},{"type":"state-icon","entity":"switch.zhimi_de_407512436_mb3_physical_controls_locked_p_7_1","icon":"mdi:lock-outline","title":"Blokada rodzicielska","tap_action":{"action":"toggle","confirmation":{"text":"Czy na pewno chcesz zmienić blokadę rodzicielską?"}},"hold_action":{"action":"more-info"},"style":{"top":"9%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","icon":"mdi:dots-vertical","title":"Więcej informacji","tap_action":{"action":"more-info"},"style":{"top":"9%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#78838d"}},{"type":"state-icon","entity":"input_boolean.sterowanie_z_aplikacji","icon":"mdi:account","title":"Sterowanie z aplikacji","tap_action":{"action":"call-service","service":"input_boolean.toggle","service_data":{"entity_id":"input_boolean.sterowanie_z_aplikacji"}},"hold_action":{"action":"more-info"},"style":{"top":"23%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"input_select.oczyszczacz_jasnosc_led","icon":"mdi:brightness-6","title":"Jasność LED","tap_action":{"action":"call-service","service":"script.led_brightness"},"hold_action":{"action":"more-info"},"style":{"top":"23%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"switch.zhimi_de_407512436_mb3_alarm_p_5_1","icon":"mdi:volume-high","title":"Dźwięki","tap_action":{"action":"toggle"},"hold_action":{"action":"more-info"},"style":{"top":"37%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_mode_auto_2","icon":"mdi:autorenew","title":"Auto","tap_action":{"action":"call-service","service":"fan.set_preset_mode","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","preset_mode":"Auto"}},"style":{"top":"54%","left":"9%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.purifier_mode_silent_2","icon":"mdi:power-sleep","title":"Night","tap_action":{"action":"call-service","service":"fan.set_preset_mode","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","preset_mode":"Night"}},"style":{"top":"54%","left":"19%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.oczyszczacz_tryb_fan","icon":"mdi:fan","title":"Fan","tap_action":{"action":"call-service","service":"script.purifier_manual_fan"},"style":{"top":"54%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.oczyszczacz_tryb_favorite","icon":"mdi:heart","title":"Favorite","tap_action":{"action":"call-service","service":"script.purifier_manual_favorite"},"style":{"top":"54%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"conditional","conditions":[{"entity":"binary_sensor.oczyszczacz_tryb_fan","state":"on"}],"elements":[{"type":"state-icon","entity":"binary_sensor.purifier_fan1_2","icon":"mdi:fan-speed-1","title":"Poziom wentylatora 1","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":33}},"style":{"top":"70%","left":"12%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_fan_2_2","icon":"mdi:fan-speed-2","title":"Poziom wentylatora 2","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":66}},"style":{"top":"70%","left":"25%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_fan_3_2","icon":"mdi:fan-speed-3","title":"Poziom wentylatora 3","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":100}},"style":{"top":"70%","left":"38%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}}]},{"type":"conditional","conditions":[{"entity":"binary_sensor.oczyszczacz_tryb_favorite","state":"on"}],"elements":[{"type":"icon","icon":"mdi:minus","title":"Zmniejsz poziom Favorite","tap_action":{"action":"call-service","service":"script.favorite_down"},"style":{"top":"70%","left":"12%","color":"#b8c4cc"}},{"type":"state-label","entity":"input_number.oczyszczacz_poziom_favorite","title":"Poziom Favorite","tap_action":{"action":"more-info"},"style":{"top":"70%","left":"25%","color":"#ff9800","font-size":"180%"}},{"type":"icon","icon":"mdi:plus","title":"Zwiększ poziom Favorite","tap_action":{"action":"call-service","service":"script.favorite_up"},"style":{"top":"70%","left":"38%","color":"#b8c4cc"}},{"type":"state-label","entity":"input_select.mi_air_purifier_3_3h_coverage","title":"Powierzchnia","tap_action":{"action":"more-info"},"style":{"top":"83%","left":"25%","color":"#ff9800","font-size":"90%"}}]},{"type":"conditional","conditions":[{"entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","state":"on"}],"elements":[{"type":"state-label","entity":"sensor.pm2_5_mieszkanie","title":"PM2.5","tap_action":{"action":"more-info"},"style":{"top":"27%","left":"70.6%","color":"white","font-size":"140%","font-weight":"600"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_temperature_p_3_8","title":"Temperatura","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"66.5%","color":"white","font-size":"72%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7","title":"Wilgotność","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"77%","color":"white","font-size":"72%"}}]},{"type":"conditional","conditions":[{"entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","state":"off"}],"elements":[{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_pm2_5_density_p_3_6","title":"PM2.5","tap_action":{"action":"more-info"},"style":{"top":"27%","left":"70.6%","color":"#8b949b","font-size":"140%","font-weight":"600"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_temperature_p_3_8","title":"Temperatura","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"66.5%","color":"#8b949b","font-size":"72%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7","title":"Wilgotność","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"77%","color":"#8b949b","font-size":"72%"}}]},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_filter_life_level_p_4_3","title":"Pozostała żywotność filtra","tap_action":{"action":"more-info"},"style":{"top":"8%","left":"91%","color":"#707981","font-size":"80%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_motor_speed_p_10_8","title":"Prędkość silnika","tap_action":{"action":"more-info"},"style":{"top":"62%","left":"90%","color":"#707981","font-size":"75%"}}]};
+/* Mi Air Purifier 3H SVG Card v1.2.0 */
+const DEFAULT_CONFIG = {"type":"picture-elements","image":"__SVG_ASSET__","elements":[{"type":"state-icon","entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","icon":"mdi:power-standby","title":"Zasilanie","tap_action":{"action":"call-service","service":"fan.toggle","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier"},"confirmation":{"text":"Czy na pewno chcesz zmienić stan oczyszczacza?"}},"hold_action":{"action":"more-info"},"style":{"top":"9%","left":"9%","--mdc-icon-size":"58px","--paper-item-icon-color":"#ff9800","--paper-item-icon-active-color":"#26c6da","filter":"drop-shadow(0 0 5px rgba(38,198,218,.35))"}},{"type":"state-icon","entity":"switch.zhimi_de_407512436_mb3_physical_controls_locked_p_7_1","icon":"mdi:lock-outline","title":"Blokada rodzicielska","tap_action":{"action":"toggle","confirmation":{"text":"Czy na pewno chcesz zmienić blokadę rodzicielską?"}},"hold_action":{"action":"more-info"},"style":{"top":"9%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","icon":"mdi:dots-vertical","title":"Więcej informacji","tap_action":{"action":"more-info"},"style":{"top":"9%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#78838d"}},{"type":"state-icon","entity":"input_boolean.sterowanie_z_aplikacji","icon":"mdi:account","title":"Sterowanie z aplikacji","tap_action":{"action":"call-service","service":"input_boolean.toggle","service_data":{"entity_id":"input_boolean.sterowanie_z_aplikacji"}},"hold_action":{"action":"more-info"},"style":{"top":"23%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"input_select.oczyszczacz_jasnosc_led","icon":"mdi:brightness-6","title":"Jasność LED","tap_action":{"action":"call-service","service":"script.led_brightness"},"hold_action":{"action":"more-info"},"style":{"top":"23%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"switch.zhimi_de_407512436_mb3_alarm_p_5_1","icon":"mdi:volume-high","title":"Dźwięki","tap_action":{"action":"toggle"},"hold_action":{"action":"more-info"},"style":{"top":"37%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_mode_auto_2","icon":"mdi:autorenew","title":"Auto","tap_action":{"action":"call-service","service":"fan.set_preset_mode","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","preset_mode":"Auto"}},"style":{"top":"54%","left":"9%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.purifier_mode_silent_2","icon":"mdi:power-sleep","title":"Night","tap_action":{"action":"call-service","service":"fan.set_preset_mode","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","preset_mode":"Night"}},"style":{"top":"54%","left":"19%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.oczyszczacz_tryb_fan","icon":"mdi:fan","title":"Fan","tap_action":{"action":"call-service","service":"script.purifier_manual_fan"},"style":{"top":"54%","left":"29%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#26c6da"}},{"type":"state-icon","entity":"binary_sensor.oczyszczacz_tryb_favorite","icon":"mdi:heart","title":"Favorite","tap_action":{"action":"call-service","service":"script.purifier_manual_favorite"},"style":{"top":"54%","left":"39%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"conditional","conditions":[{"entity":"binary_sensor.oczyszczacz_tryb_fan","state":"on"}],"elements":[{"type":"state-icon","entity":"binary_sensor.purifier_fan1_2","icon":"mdi:fan-speed-1","title":"Poziom wentylatora 1","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":33}},"style":{"top":"70%","left":"12%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_fan_2_2","icon":"mdi:fan-speed-2","title":"Poziom wentylatora 2","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":66}},"style":{"top":"70%","left":"25%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}},{"type":"state-icon","entity":"binary_sensor.purifier_fan_3_2","icon":"mdi:fan-speed-3","title":"Poziom wentylatora 3","tap_action":{"action":"call-service","service":"fan.set_percentage","service_data":{"entity_id":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","percentage":100}},"style":{"top":"70%","left":"38%","--paper-item-icon-color":"#78838d","--paper-item-icon-active-color":"#ff9800"}}]},{"type":"conditional","conditions":[{"entity":"binary_sensor.oczyszczacz_tryb_favorite","state":"on"}],"elements":[{"type":"icon","icon":"mdi:minus","title":"Zmniejsz poziom Favorite","tap_action":{"action":"call-service","service":"script.favorite_down"},"style":{"top":"70%","left":"12%","color":"#b8c4cc"}},{"type":"state-label","entity":"input_number.oczyszczacz_poziom_favorite","title":"Poziom Favorite","tap_action":{"action":"more-info"},"style":{"top":"70%","left":"25%","color":"#ff9800","font-size":"180%"}},{"type":"icon","icon":"mdi:plus","title":"Zwiększ poziom Favorite","tap_action":{"action":"call-service","service":"script.favorite_up"},"style":{"top":"70%","left":"38%","color":"#b8c4cc"}},{"type":"state-label","entity":"input_select.mi_air_purifier_3_3h_coverage","title":"Powierzchnia","tap_action":{"action":"more-info"},"style":{"top":"83%","left":"25%","color":"#ff9800","font-size":"90%"}}]},{"type":"conditional","conditions":[{"entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","state":"on"}],"elements":[{"type":"state-label","entity":"sensor.pm2_5_mieszkanie","title":"PM2.5","tap_action":{"action":"more-info"},"style":{"top":"29%","left":"70.6%","color":"white","font-size":"150%","font-weight":"600"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_temperature_p_3_8","title":"Temperatura","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"65.8%","color":"white","font-size":"75%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7","title":"Wilgotność","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"75.5%","color":"white","font-size":"75%"}}]},{"type":"conditional","conditions":[{"entity":"fan.zhimi_de_407512436_mb3_s_2_air_purifier","state":"off"}],"elements":[{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_pm2_5_density_p_3_6","title":"PM2.5","tap_action":{"action":"more-info"},"style":{"top":"29%","left":"70.6%","color":"#8b949b","font-size":"150%","font-weight":"600"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_temperature_p_3_8","title":"Temperatura","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"65.8%","color":"#8b949b","font-size":"75%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7","title":"Wilgotność","tap_action":{"action":"more-info"},"style":{"top":"39%","left":"75.5%","color":"#8b949b","font-size":"75%"}}]},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_filter_life_level_p_4_3","title":"Pozostała żywotność filtra","tap_action":{"action":"more-info"},"style":{"top":"8%","left":"91%","color":"#707981","font-size":"80%"}},{"type":"state-label","entity":"sensor.zhimi_de_407512436_mb3_motor_speed_p_10_8","title":"Prędkość silnika","tap_action":{"action":"more-info"},"style":{"top":"62%","left":"90%","color":"#707981","font-size":"75%"}}]};
 const ASSET_URL = new URL('./mi_air_purifier_3h.svg', import.meta.url).href;
 class MiAirPurifier3HCard extends HTMLElement {
   setConfig(config) {
@@ -11,6 +11,8 @@ class MiAirPurifier3HCard extends HTMLElement {
     this._hass = value;
     if (this._inner) this._inner.hass = value;
   }
+  static getConfigElement() { return document.createElement('mi-air-purifier-3h-card-editor'); }
+  static getStubConfig() { return { type: 'custom:mi-air-purifier-3h-card' }; }
   getCardSize() { return 5; }
   getGridOptions() { return { columns: 12, rows: 5, min_columns: 6 }; }
   async _render() {
@@ -23,7 +25,7 @@ class MiAirPurifier3HCard extends HTMLElement {
         if (Array.isArray(obj)) { obj.forEach(replace); return; }
         if (!obj || typeof obj !== 'object') return;
         for (const [key, val] of Object.entries(obj)) {
-          if (typeof val === 'string' && (key === 'entity' || key === 'entity_id')) {
+          if (typeof val === 'string' && (key === 'entity' || key === 'entity_id' || key === 'service')) {
             obj[key] = userConfig.entities[val] || val;
           } else replace(val);
         }
@@ -46,6 +48,124 @@ class MiAirPurifier3HCard extends HTMLElement {
     }
   }
 }
+
+// Lovelace visual editor: changes are persisted through config-changed events.
+const ENTITY_FIELDS = [
+  ['fan.zhimi_de_407512436_mb3_s_2_air_purifier','Oczyszczacz (fan)'],
+  ['sensor.pm2_5_mieszkanie','PM2.5 podczas pracy'],
+  ['sensor.zhimi_de_407512436_mb3_pm2_5_density_p_3_6','PM2.5 po wyłączeniu'],
+  ['sensor.zhimi_de_407512436_mb3_temperature_p_3_8','Temperatura'],
+  ['sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7','Wilgotność'],
+  ['sensor.zhimi_de_407512436_mb3_filter_life_level_p_4_3','Żywotność filtra'],
+  ['sensor.zhimi_de_407512436_mb3_motor_speed_p_10_8','Prędkość silnika'],
+  ['switch.zhimi_de_407512436_mb3_physical_controls_locked_p_7_1','Blokada rodzicielska'],
+  ['switch.zhimi_de_407512436_mb3_alarm_p_5_1','Dźwięki'],
+  ['input_boolean.sterowanie_z_aplikacji','Sterowanie z aplikacji'],
+  ['input_select.oczyszczacz_jasnosc_led','Jasność LED'],
+  ['binary_sensor.purifier_mode_auto_2','Wskaźnik Auto'],
+  ['binary_sensor.purifier_mode_silent_2','Wskaźnik Night'],
+  ['binary_sensor.oczyszczacz_tryb_fan','Wskaźnik Fan'],
+  ['binary_sensor.oczyszczacz_tryb_favorite','Wskaźnik Favorite'],
+  ['binary_sensor.purifier_fan1_2','Wskaźnik wentylatora 1'],
+  ['binary_sensor.purifier_fan_2_2','Wskaźnik wentylatora 2'],
+  ['binary_sensor.purifier_fan_3_2','Wskaźnik wentylatora 3'],
+  ['input_number.oczyszczacz_poziom_favorite','Poziom Favorite'],
+  ['input_select.mi_air_purifier_3_3h_coverage','Powierzchnia Favorite']
+];
+const SCRIPT_FIELDS = [
+  ['script.led_brightness','Zmiana jasności LED'],
+  ['script.purifier_manual_favorite','Tryb Favorite'],
+  ['script.purifier_manual_fan','Tryb Fan'],
+  ['script.favorite_down','Favorite: minus'],
+  ['script.favorite_up','Favorite: plus']
+];
+class MiAirPurifier3HCardEditor extends HTMLElement {
+  setConfig(config) {
+    this._config = JSON.parse(JSON.stringify(config || {}));
+    this._render();
+  }
+  set hass(hass) {
+    this._hass = hass;
+    for (const picker of this.querySelectorAll('ha-entity-picker')) picker.hass = hass;
+  }
+  _render() {
+    this.replaceChildren();
+    const style = document.createElement('style');
+    style.textContent = `
+      .editor { display:grid; gap:14px; padding:8px 0; color:var(--primary-text-color); }
+      .group { display:grid; gap:12px; }
+      h3 { margin:8px 0 0; font-size:16px; }
+      p { margin:0; color:var(--secondary-text-color); font-size:13px; }
+      label { display:grid; gap:5px; font-size:13px; }
+      ha-entity-picker, input { width:100%; box-sizing:border-box; }
+      input { padding:12px; border:1px solid var(--divider-color,#777); border-radius:8px;
+        background:var(--card-background-color,#222); color:var(--primary-text-color,#fff); }
+      input:focus-visible { outline:2px solid var(--primary-color,#26c6da); }
+      details { border:1px solid var(--divider-color,#555); border-radius:10px; padding:12px; }
+      summary { cursor:pointer; font-weight:600; }
+    `;
+    const container = document.createElement('div');
+    container.className = 'editor';
+    const intro = document.createElement('p');
+    intro.textContent = 'Przypisz encje i skrypty. Niezmienione pola używają oryginalnych identyfikatorów.';
+    container.append(intro);
+    const group = (heading, fields, picker) => {
+      const details = document.createElement('details');
+      details.open = heading === 'Urządzenie i pomiary';
+      const summary = document.createElement('summary');
+      summary.textContent = heading;
+      details.append(summary);
+      const body = document.createElement('div');
+      body.className = 'group';
+      body.style.marginTop = '14px';
+      for (const [key, labelText] of fields) {
+        const label = document.createElement('label');
+        const text = document.createElement('span');
+        text.textContent = labelText;
+        label.append(text);
+        const value = this._config.entities?.[key] || key;
+        if (picker) {
+          const input = document.createElement('ha-entity-picker');
+          input.hass = this._hass;
+          input.value = value;
+          input.setAttribute('allow-custom-entity', '');
+          input.addEventListener('value-changed', ev => {
+            if (ev.detail && typeof ev.detail.value === 'string') this._change(key, ev.detail.value);
+          });
+          label.append(input);
+        } else {
+          const input = document.createElement('input');
+          input.type = 'text';
+          input.value = value;
+          input.setAttribute('aria-label', labelText);
+          input.addEventListener('change', () => this._change(key, input.value.trim()));
+          label.append(input);
+        }
+        body.append(label);
+      }
+      details.append(body);
+      container.append(details);
+    };
+    group('Urządzenie i pomiary', ENTITY_FIELDS.slice(0,7), true);
+    group('Przełączniki, tryby i pomocnicze encje', ENTITY_FIELDS.slice(7), true);
+    group('Skrypty', SCRIPT_FIELDS, false);
+    this.append(style,container);
+  }
+  _change(original, updated) {
+    const config = JSON.parse(JSON.stringify(this._config));
+    const entities = { ...(config.entities || {}) };
+    if (!updated || updated === original) delete entities[original];
+    else entities[original] = updated;
+    if (Object.keys(entities).length) config.entities = entities;
+    else delete config.entities;
+    this._config = config;
+    this.dispatchEvent(new CustomEvent('config-changed', { detail: { config }, bubbles:true, composed:true }));
+  }
+}
+if (!customElements.get('mi-air-purifier-3h-card-editor')) {
+  customElements.define('mi-air-purifier-3h-card-editor', MiAirPurifier3HCardEditor);
+}
+
 if (!customElements.get('mi-air-purifier-3h-card')) customElements.define('mi-air-purifier-3h-card', MiAirPurifier3HCard);
 window.customCards = window.customCards || [];
 if (!window.customCards.some(card => card.type === 'mi-air-purifier-3h-card')) {

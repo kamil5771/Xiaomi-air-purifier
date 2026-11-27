@@ -3,8 +3,8 @@
 <rect width="480" height="330" fill="url(#bg)"/>
 <rect x="225" y="14" width="228" height="278" rx="12" fill="url(#body)"/>
 <path d="M225 215H453V280Q453 292 441 292H237Q225 292 225 280Z" fill="url(#holes)" opacity=".9"/>
-<circle cx="339" cy="118" r="73" fill="#050608"/>
-<circle cx="339" cy="171" r="12" fill="none" stroke="#3fda43" stroke-width="2" opacity=".8"/>
-<circle cx="339" cy="171" r="7" fill="none" stroke="#6b7780" stroke-width="1"/>
-<text x="240" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#edf3f6">Mi Air Purifier 3H</text>
+<circle cx="339" cy="118" r="79" fill="#050608"/>
+<g transform="translate(363 139)" fill="none" stroke="#f1f5f7" stroke-width="1.6" stroke-linecap="round"><path d="M-7 -4 Q0 -10 7 -4"/><path d="M-4 -1 Q0 -5 4 -1"/><circle cx="0" cy="2" r="1" fill="#f1f5f7" stroke="none"/></g><circle cx="339" cy="174" r="12" fill="none" stroke="#3fda43" stroke-width="2" opacity=".8"/>
+<circle cx="339" cy="174" r="7" fill="none" stroke="#6b7780" stroke-width="1"/>
+<text x="240" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#edf3f6">Mi Air Purifier 3H</text>
 </svg>
