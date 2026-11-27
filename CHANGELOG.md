@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.1 - 2026-11-27
+- Matched the reference card geometry: wider, shorter purifier, smaller circular display and footer inside the card.
+- Repositioned and resized PM2.5, temperature and humidity overlay to align with SVG coordinates.
+- Kept Wi-Fi icon, visual editor and controls.
+
+
 ## v1.2.0 - 2026-11-27
 - Added Lovelace visual editor with native entity pickers and script service inputs.
 - Added config-changed persistence and configurable script service mappings.
