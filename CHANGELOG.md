@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2.2 - 2026-11-27
+- SVG geometry measured from the original PNG card (480x321): display circle, ring, Wi-Fi and title positions.
+- PM2.5, temperature, humidity, filter and motor labels restored to the original positions and sizes.
+- SVG URL versioned to avoid browser cache.
+- Removed forced grid height (empty space under the card).
+
+
 ## v1.2.1 - 2026-11-27
 - Matched the reference card geometry: wider, shorter purifier, smaller circular display and footer inside the card.
 - Repositioned and resized PM2.5, temperature and humidity overlay to align with SVG coordinates.

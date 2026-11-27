@@ -1,5 +1,5 @@
 type: picture-elements
-image: /local/purifier/mi_air_purifier_3h.svg
+image: /local/purifier/mi_air_purifier_3h.svg?v=1.2.2
 elements:
 - type: state-icon
   entity: fan.zhimi_de_407512436_mb3_s_2_air_purifier
@@ -250,31 +250,45 @@ elements:
     tap_action:
       action: more-info
     style:
-      top: 27%
-      left: 70.6%
-      color: white
+      top: 19%
+      left: 68.5%
       font-size: 150%
-      font-weight: '600'
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
+      color: white
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_temperature_p_3_8
     title: Temperatura
     tap_action:
       action: more-info
     style:
-      top: 38%
-      left: 65.6%
+      top: 32%
+      left: 64%
+      font-size: 75%
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
       color: white
-      font-size: 80%
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7
     title: Wilgotność
     tap_action:
       action: more-info
     style:
-      top: 38%
-      left: 75.5%
+      top: 32%
+      left: 71%
+      font-size: 75%
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
       color: white
-      font-size: 80%
 - type: conditional
   conditions:
   - entity: fan.zhimi_de_407512436_mb3_s_2_air_purifier
@@ -286,51 +300,65 @@ elements:
     tap_action:
       action: more-info
     style:
-      top: 27%
-      left: 70.6%
-      color: '#8b949b'
+      top: 19%
+      left: 68.5%
       font-size: 150%
-      font-weight: '600'
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
+      color: '#8b949b'
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_temperature_p_3_8
     title: Temperatura
     tap_action:
       action: more-info
     style:
-      top: 38%
-      left: 65.6%
+      top: 32%
+      left: 64%
+      font-size: 75%
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
       color: '#8b949b'
-      font-size: 80%
   - type: state-label
     entity: sensor.zhimi_de_407512436_mb3_relative_humidity_p_3_7
     title: Wilgotność
     tap_action:
       action: more-info
     style:
-      top: 38%
-      left: 75.5%
+      top: 32%
+      left: 71%
+      font-size: 75%
+      min-width: 40px
+      min-height: 40px
+      text-align: center
+      transform: translate(-50%, 0)
+      z-index: 20
       color: '#8b949b'
-      font-size: 80%
 - type: state-label
   entity: sensor.zhimi_de_407512436_mb3_filter_life_level_p_4_3
   title: Pozostała żywotność filtra
   tap_action:
     action: more-info
   style:
-    top: 8%
-    left: 91%
+    top: 10%
+    left: 92%
     color: '#707981'
-    font-size: 80%
+    font-size: 100%
 - type: state-label
   entity: sensor.zhimi_de_407512436_mb3_motor_speed_p_10_8
   title: Prędkość silnika
   tap_action:
     action: more-info
   style:
-    top: 62%
+    top: 60%
     left: 90%
     color: '#707981'
-    font-size: 75%
+    font-size: 80%
 card_mod:
   style: "ha-card {\n  border-radius: 18px !important;\n  overflow: hidden !important;\n\
     \  border: 1px solid rgba(38,198,218,.3) !important;\n  background: #18191b !important;\n\
