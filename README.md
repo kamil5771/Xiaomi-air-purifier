@@ -1,4 +1,4 @@
-# Mi Air Purifier 3H SVG Card (v1.2.3)
+# Mi Air Purifier 3H SVG Card (v1.2.4)
 
 A vector-based Home Assistant dashboard card for Xiaomi Mi Air Purifier 3H, using native `picture-elements` controls and a bundled SVG asset. No PNG images.
 

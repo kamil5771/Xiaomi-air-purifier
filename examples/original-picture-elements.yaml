@@ -1,5 +1,5 @@
 type: picture-elements
-image: /local/purifier/mi_air_purifier_3h.svg?v=1.2.3
+image: /local/purifier/mi_air_purifier_3h.svg?v=1.2.4
 elements:
 - type: state-icon
   entity: fan.zhimi_de_407512436_mb3_s_2_air_purifier

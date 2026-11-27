@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.4 - 2026-11-27
+- Display circle centered on the PM2.5 / temperature / humidity labels (cx 329, cy 92).
+- Ring and Wi-Fi icon aligned to the new circle.
+
+
 ## v1.2.3 - 2026-11-27
 - All control positions, sizes and colors restored 1:1 from the original card (power icon 80px).
 - Original card border (turquoise, radius 18px) applied.
